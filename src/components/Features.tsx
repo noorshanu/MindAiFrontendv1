@@ -2,7 +2,6 @@
 
 import React from 'react'
 import Image from 'next/image'
-import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { FiMessageCircle, FiBookOpen, FiUser, FiBell } from 'react-icons/fi'
 import { GiVrHeadset } from 'react-icons/gi'
