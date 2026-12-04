@@ -89,8 +89,10 @@ export function WebinarCountdown() {
   }, [])
 
   useEffect(() => {
-    setMounted(true)
-    const tick = () => setTimeLeft(getTimeLeft(target))
+    const tick = () => {
+      setMounted(true)
+      setTimeLeft(getTimeLeft(target))
+    }
     tick()
     const id = setInterval(tick, 1000)
     return () => clearInterval(id)

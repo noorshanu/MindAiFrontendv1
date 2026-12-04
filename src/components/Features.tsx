@@ -2,18 +2,15 @@
 
 import React from 'react'
 import Image from 'next/image'
-import Link from 'next/link'
 import { motion } from 'framer-motion'
+import { FiMessageCircle, FiBookOpen, FiUser, FiBell } from 'react-icons/fi'
+import { GiVrHeadset } from 'react-icons/gi'
 import AnimatedFeatureCard from './AnimatedFeatureCard'
 
 const Features = () => {
   const features = [
     {
-      icon: (
-        <svg className='w-6 h-6' fill='currentColor' viewBox='0 0 24 24'>
-          <path d='M12 14c1.66 0 2.99-1.34 2.99-3L15 5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.3-3c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.48 6-3.3 6-6.72h-1.7z' />
-        </svg>
-      ),
+      icon: <FiMessageCircle className='w-6 h-6' />,
       title: 'Talk to your AI Psychologist:',
       description: 'Real conversations. Real support. Trained to listen, understand, and guide — just like a human therapist, but always available.',
       image: '/talk.png',
@@ -21,11 +18,7 @@ const Features = () => {
       ctaLink: '/chat'
     },
     {
-      icon: (
-        <svg className='w-6 h-6' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-          <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z' />
-        </svg>
-      ),
+      icon: <FiBookOpen className='w-6 h-6' />,
       title: 'Mood Prediction & Journaling:',
       description: 'Track your emotions, write freely, and let Mind\'s AI detect patterns, triggers, and emotional trends – all privately and securely.',
       image: '/mood.png',
@@ -33,11 +26,7 @@ const Features = () => {
       ctaLink: '/mood'
     },
     {
-      icon: (
-        <svg className='w-6 h-6' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-          <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z' />
-        </svg>
-      ),
+      icon: <GiVrHeadset className='w-6 h-6' />,
       title: 'VR Therapy Mode:',
       description: 'Step into a peaceful virtual room. Talk to a lifelike version of someone you trust. Be heard, seen, and understood – without judgment.',
       image: '/vr.png',
@@ -45,11 +34,7 @@ const Features = () => {
       ctaLink: '/vr-therapy'
     },
     {
-      icon: (
-        <svg className='w-6 h-6' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-          <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z' />
-        </svg>
-      ),
+      icon: <FiUser className='w-6 h-6' />,
       title: 'Avatar Therapy:',
       description: 'Create a lifelike avatar of someone you miss or need closure with. Heal through safe, AI-guided conversations.',
       image: '/avatar.png',
@@ -127,9 +112,7 @@ const Features = () => {
           >
             <div className='flex items-center justify-start gap-4 mb-6 px-6 mt-4'>
               <div className='text-[#000] bg-[#84B357] rounded-2xl p-2 shrink-0 text-xl  '>
-                <svg className='w-6 h-6' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                  <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9' />
-                </svg>
+                <FiBell className='w-6 h-6' />
               </div>
               <h3 className='text-xl font-semibold text-black '>
                 A Gentle Check-In, Every Day:

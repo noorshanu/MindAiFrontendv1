@@ -4,7 +4,7 @@ import React from 'react'
 import { motion } from 'framer-motion'
 import { Navbar } from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import { FaComments, FaVrCardboard, FaChartLine, FaUser, FaShieldAlt, FaArrowRight } from 'react-icons/fa'
+import { FaComments, FaVrCardboard, FaChartLine, FaUser, FaShieldAlt, FaArrowRight, FaShoppingBag } from 'react-icons/fa'
 import Appdownload from '@/components/Appdownload'
 import MobileAppGallary from '@/components/MobileAppGallary'
 
@@ -164,6 +164,37 @@ const ProductClient = () => {
               </p>
             </motion.div>
           </div>
+
+          {/* Mind's AI Shop */}
+          <motion.section
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className='bg-white rounded-2xl p-8 sm:p-12 text-center max-w-4xl mx-auto'
+            style={{
+              boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)'
+            }}
+          >
+            <div className='bg-[#84B357] rounded-xl p-3 w-fit mx-auto mb-4'>
+              <FaShoppingBag className='w-6 h-6 text-[#ffffff]' />
+            </div>
+            <h2 className='text-3xl font-bold font-mon text-[#2C5F5D] mb-3'>
+              Mind&apos;s AI <span className='text-[#84B357]'>Shop</span>
+            </h2>
+            <p className='text-gray-800 text-lg font-mon font-semibold mb-6'>
+              Discover wellness products that support your journey.
+            </p>
+            <p className='text-gray-700 font-mon leading-relaxed mb-4'>
+              Whether you want to feel calmer, understand yourself better, or build habits that stick, Mind&apos;s AI gives you tools to keep growing, one step at a time.
+            </p>
+            <p className='text-gray-700 font-mon leading-relaxed mb-6'>
+              Less overthinking. More self-understanding. Your growth, your way.
+            </p>
+            <p className='text-[#84B357] font-mon font-semibold text-lg'>
+              Mind&apos;s AI — Your mind. Your vibe. Your growth.
+            </p>
+          </motion.section>
         </div>
       </div>
       <MobileAppGallary />

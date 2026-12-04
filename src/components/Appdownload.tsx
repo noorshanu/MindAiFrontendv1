@@ -74,8 +74,10 @@ const Appdownload = () => {
                 />
               </motion.button>
               
-              <motion.button
-                onClick={handleAppClick}
+              <motion.a
+                href='https://play.google.com/store/apps/details?id=com.live.mindsai.app&hl=en_IN'
+                target='_blank'
+                rel='noopener noreferrer'
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -91,7 +93,7 @@ const Appdownload = () => {
                   height={60}
                   className='h-auto'
                 />
-              </motion.button>
+              </motion.a>
             </div>
           </motion.div>
 
@@ -175,7 +177,7 @@ const Appdownload = () => {
                     transition={{ delay: 0.3 }}
                     className='text-3xl font-bold font-mon text-[#2C5F5D] mb-4'
                   >
-                    Stay Tuned! 🚀
+                    Coming Soon to iOS! 🍎
                   </motion.h3>
 
                   {/* Message */}
@@ -185,8 +187,8 @@ const Appdownload = () => {
                     transition={{ delay: 0.4 }}
                     className='text-gray-600 text-lg font-mon mb-6 leading-relaxed'
                   >
-                    We&apos;re working hard to bring you the <span className='text-[#84B357] font-semibold'>Mind&apos;s AI</span> app experience. 
-                    It&apos;s coming soon to both App Store and Google Play!
+                    The <span className='text-[#84B357] font-semibold'>Mind&apos;s AI</span> iOS app is coming soon. 
+                    In the meantime, we&apos;re already available on Google Play!
                   </motion.p>
 
                   {/* Subtext */}
@@ -196,21 +198,24 @@ const Appdownload = () => {
                     transition={{ delay: 0.5 }}
                     className='text-sm text-gray-500 font-mon mb-6'
                   >
-                    Be the first to know when we launch! 🎉
+                    Android users can download the app today.
                   </motion.p>
 
                   {/* Button */}
-                  <motion.button
+                  <motion.a
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.6 }}
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
+                    href='https://play.google.com/store/apps/details?id=com.live.mindsai.app&hl=en_IN'
+                    target='_blank'
+                    rel='noopener noreferrer'
                     onClick={closeModal}
-                    className='bg-[#84B357] text-white px-8 py-3 rounded-lg font-medium font-mon text-lg shadow-lg hover:shadow-xl transition-all duration-300'
+                    className='inline-block bg-[#84B357] text-white px-8 py-3 rounded-lg font-medium font-mon text-lg shadow-lg hover:shadow-xl transition-all duration-300'
                   >
-                    Got it!
-                  </motion.button>
+                    Get it on Google Play
+                  </motion.a>
                 </div>
               </motion.div>
             </motion.div>
