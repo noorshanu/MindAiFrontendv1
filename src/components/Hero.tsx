@@ -1,10 +1,17 @@
 'use client'
 
-import React from 'react'
+import React, { useState } from 'react'
 import Image from 'next/image'
 import { motion } from 'framer-motion'
+import IosComingSoonModal from './IosComingSoonModal'
+
+const WEB_APP_URL = 'https://app.mindsai.in/login'
+const PLAY_STORE_URL =
+  'https://play.google.com/store/apps/details?id=com.live.mindsai.app&hl=en_IN'
 
 const Hero = () => {
+  const [showModal, setShowModal] = useState(false)
+
   return (
     <motion.div 
       initial={{ opacity: 0, y: 30 }}
@@ -57,7 +64,7 @@ const Hero = () => {
           {/* Call-to-Action Buttons */}
           <div className='flex flex-col gap-4 w-full max-w-sm'>
             <a
-              href='https://app.mindsai.in/login'
+              href={WEB_APP_URL}
               target='_blank'
               rel='noopener noreferrer'
               className='block w-full bg-[#84B357] text-white py-3 px-4 rounded-2xl font-mon font-thin text-center hover:bg-[#709944] transition-colors text-2xl leading-none'
@@ -68,21 +75,44 @@ const Hero = () => {
             >
               CHAT WITH YOUR MIND&apos;S AI
             </a>
-            <a
-              href='https://play.google.com/store/apps/details?id=com.live.mindsai.app&hl=en_IN'
-              target='_blank'
-              rel='noopener noreferrer'
-              className='block w-full bg-[#84B357] text-white py-3 px-4 rounded-2xl font-mon font-thin text-center hover:bg-[#709944] transition-colors text-2xl leading-none'
-              style={{
-                boxShadow: '4px 4px 13px 0px #1A4041',
-
-              }}
-            >
-              EXPOSURE THERAPY
-            </a>
+            <div className='flex flex-row flex-wrap items-center justify-center gap-4'>
+              <button
+                type='button'
+                onClick={() => setShowModal(true)}
+                className='inline-block cursor-pointer bg-transparent border-none p-0 hover:scale-105 active:scale-95 transition-transform'
+              >
+                <Image
+                  src='/appstore.png'
+                  alt='Download on the App Store'
+                  width={180}
+                  height={60}
+                  className='h-auto'
+                />
+              </button>
+              <a
+                href={PLAY_STORE_URL}
+                target='_blank'
+                rel='noopener noreferrer'
+                className='inline-block hover:scale-105 active:scale-95 transition-transform'
+              >
+                <Image
+                  src='/googleplay.png'
+                  alt='Get it on Google Play'
+                  width={180}
+                  height={60}
+                  className='h-auto'
+                />
+              </a>
+            </div>
           </div>
         </motion.div>
       </div>
+
+      <IosComingSoonModal
+        open={showModal}
+        onClose={() => setShowModal(false)}
+        playStoreUrl={PLAY_STORE_URL}
+      />
     </motion.div>
   )
 }
